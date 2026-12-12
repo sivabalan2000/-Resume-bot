@@ -1,0 +1,6 @@
+{
+  "name": "Candidly — Resume Interview Q&A Bot",
+  "description": "Interactive AI resume interview coach that extracts resume claims, conducts realistic multi-turn Q&A interviews, evaluates answers, and builds tailored study guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
